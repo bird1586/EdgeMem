@@ -1,0 +1,10 @@
+{
+  "name": "edgemem",
+  "version": "1.0.0",
+  "description": "Serverless, $0/mo personal memory hub for MCP — controlled tag routing + SQLite FTS5 on Cloudflare D1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/lib.test.js"
+  }
+}

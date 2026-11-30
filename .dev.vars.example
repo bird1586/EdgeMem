@@ -1,0 +1,6 @@
+# Local dev only (wrangler dev reads this file). Never commit real values.
+# Generate two random strings, e.g. openssl rand -hex 16, and set them as
+# secrets on deploy: wrangler secret put MUSE_FULL_TOKEN / CLAUDE_DEV_TOKEN.
+MUSE_FULL_TOKEN=<your-full-token>
+CLAUDE_DEV_TOKEN=<your-dev-token>
+TZ_OFFSET_HOURS=8

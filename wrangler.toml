@@ -1,0 +1,23 @@
+# EdgeMem — fill in your own IDs, then:
+#   wrangler d1 create edgemem-db
+#   wrangler d1 execute edgemem-db --file=schema.sql
+#   wrangler d1 execute edgemem-db --file=seed.sql
+#   wrangler secret put MUSE_FULL_TOKEN
+#   wrangler secret put CLAUDE_DEV_TOKEN
+#   wrangler deploy
+#
+# Or skip wrangler entirely: python3 deploy.py --account-id <id> --db-id <uuid>
+name = "edgemem"
+main = "index.js"
+compatibility_date = "2026-11-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "edgemem-db"
+database_id = "YOUR-D1-DATABASE-ID"
+
+[triggers]
+crons = ["0 19 * * *"] # daily dream run, 03:00 CST
+
+[vars]
+TZ_OFFSET_HOURS = "8"
