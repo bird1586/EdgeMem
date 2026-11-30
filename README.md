@@ -1,3 +1,5 @@
+![EdgeMem](docs/social-preview-wide.png)
+
 # EdgeMem
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/bird1586/EdgeMem)
