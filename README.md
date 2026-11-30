@@ -1,6 +1,7 @@
 # EdgeMem
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/bird1586/EdgeMem)
+[![Tests](https://github.com/bird1586/EdgeMem/actions/workflows/test.yml/badge.svg)](https://github.com/bird1586/EdgeMem/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-orange)](https://workers.cloudflare.com/)
 [![MCP](https://img.shields.io/badge/MCP-Remote%20Server-blue)](https://modelcontextprotocol.io/)
